@@ -32,6 +32,16 @@
 
 <p align="center"><a href="examples/02-detailed-with-highlights-immunology.jpeg"><img src="examples/02-detailed-with-highlights-immunology.jpeg" alt="Подробная схема иммунологических механизмов" width="900"></a></p>
 
+**Другие примеры этого промпта:**
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="examples/06-matte-alpha-synuclein-proteostasis.jpeg"><img src="examples/06-matte-alpha-synuclein-proteostasis.jpeg" alt="Схема накопления альфа-синуклеина и путей его удаления" width="280"></a><br><strong>Альфа-синуклеин и протеостаз</strong></td>
+<td align="center" width="33%"><a href="examples/07-matte-ltp-ltd.jpeg"><img src="examples/07-matte-ltp-ltd.jpeg" alt="Сравнение длительной потенциации и длительной депрессии синапса" width="280"></a><br><strong>Синаптическая пластичность</strong></td>
+<td align="center" width="33%"><a href="examples/08-matte-cortico-striatal-schizophrenia.jpeg"><img src="examples/08-matte-cortico-striatal-schizophrenia.jpeg" alt="Схема префронтальной коры и дофаминергического синапса стриатума" width="280"></a><br><strong>Корково-стриарные цепи</strong></td>
+</tr>
+</table>
+
 **Исходный промпт:** [открыть TXT](рисунки_с_блеском_nature.txt).
 
 ---
