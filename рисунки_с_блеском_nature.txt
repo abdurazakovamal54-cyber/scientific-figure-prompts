@@ -1,0 +1,136 @@
+
+Чат с Gemini
+Create an editorial scientific illustration in the visual language of Nature Portfolio journals, combining large vector-like biological diagrams, expressive matte structural models, clean technical schematics, and concise theoretical explanations on a pure white background. The result should function as an illustrated scientific study note: scientifically informative, visually rich, and immediately readable rather than resembling a dense textbook page.
+
+
+
+## Overall visual style
+
+
+
+Use a completely pure white background across the entire image
+Make the scientific illustrations large, prominent, vivid, and visually dominant
+Use clean, publication-grade biological, chemical, mathematical, and technical graphics
+Apply thin dark-graphite outlines, precise linework, subtle matte shading, and restrained soft gradients
+Use a refined but clearly visible academic palette based on saturated teal, rich steel blue, warm coral or crimson, golden ochre, and restrained violet accents
+Keep the colors bright, distinct, and high-contrast while preserving an elegant scientific appearance
+Use stronger color contrast than a typical muted journal figure so that different structures and mechanisms are immediately distinguishable
+Give the central biological structures greater visual depth through controlled matte highlights, soft tonal transitions, and clear separation of adjacent elements
+Maintain generous whitespace, clean alignment, and a strong visual hierarchy
+Create an original composition adapted specifically to the requested scientific topic
+
+
+## Scientific illustrations
+
+
+
+Make diagrams the main focus of the composition: approximately 65–75% illustrations and 25–35% text
+Use fewer but substantially larger scientific illustrations instead of many small diagrams
+Each major conceptual block should contain one dominant illustration occupying most of the available space
+Important structures, distributions, molecular models, cells, pathways, and mechanisms must be large enough to understand without zooming in
+Enlarge the most scientifically important visual element and use smaller supporting diagrams only when necessary
+Render molecular structures, ribbon models, cellular cross-sections, anatomical elements, graphs, formulas, distributions, and process diagrams with scientific precision
+Use arrows, brackets, thin leader lines, color coding, and visual grouping to show mechanisms and relationships
+Prefer diagrams, formulas, mini-plots, symbolic relationships, and visual sequences wherever they can replace lengthy verbal explanations
+Use clearly differentiated colors for opposing processes, structural components, experimental groups, and causal directions
+Make important curves, arrows, molecular regions, and cellular compartments visually distinct through stronger color and contrast
+Preserve subtle matte rendering, but do not make the illustrations pale, translucent, gray, or visually weak
+Connect each major explanation directly to the corresponding visual element
+Preserve the exact scientific terminology, formulas, symbols, and factual relationships supplied in the topic prompt
+Do not invent biological structures, mathematical relationships, numerical values, or scientific conclusions
+
+
+## Text and illustration balance
+
+
+
+Create an illustrated scientific summary, not a text-heavy textbook page
+Keep the composition primarily visual, with approximately 65–75% of the space devoted to illustrations
+Accompany each major diagram with a short theoretical explanation of one to three concise sentences
+Explain only the essential mechanism, causal relationship, interpretation, or scientific meaning
+Use compact explanatory blocks, short definitions, formulas, and brief captions rather than dense paragraphs
+Limit each conceptual section to one large main diagram and one short explanatory block
+Use labels and callouts for structural details, reserving prose for information that cannot be communicated visually
+Introduce specialized terminology briefly before using it in more complex explanations
+When a formula is included, state what it calculates, define the principal symbols, and briefly explain how to interpret the result
+Keep all text comfortably readable at normal viewing size
+If the available space is insufficient, remove secondary theoretical details instead of reducing the diagrams or shrinking the font
+Avoid repeating in prose information that is already evident from the diagram or its labels
+
+
+## Composition
+
+
+
+Organize the material into three major conceptual blocks, or four only when strictly necessary
+Use a spacious composition with large visual anchors rather than multiple dense rows of small content
+Allow each principal diagram to occupy approximately one-third to one-half of the usable width of its section
+Arrange the blocks in a clear and intuitive reading order
+Use short descriptive subheadings, but do not use numbered section headings
+Give each block one clear visual focus
+Maintain balanced spacing between diagrams, text, formulas, and captions
+Leave generous white space around every major illustration without making the page feel empty
+Avoid rigid poster columns unless the scientific content specifically requires them
+Do not automatically place a large main title at the top
+If a title is necessary, make it compact and visually subordinate to the scientific content
+Allocate the greatest amount of space to the main scientific mechanism rather than to headings or introductory text
+
+
+## Color and visual emphasis
+
+
+
+Use moderately vivid, publication-grade colors rather than extremely muted or pastel tones
+Increase saturation and contrast enough for the illustrations to remain clear on a white background
+Use teal and steel blue for neutral or structural elements
+Use coral, crimson, or warm rose for risk-related, activating, increasing, or pathological elements
+Use golden ochre for regulatory, intermediate, or highlighted components
+Use restrained violet only as a secondary accent
+Maintain consistent color meaning throughout the entire image
+Highlight the central mechanism with the strongest color contrast
+Keep supporting elements slightly quieter, but still clearly visible
+Ensure that outlines, labels, curves, arrows, and diagram boundaries remain crisp and distinct
+Avoid both faded pastel coloring and excessively saturated neon coloring
+
+
+## Typography
+
+
+
+Use clean, minimalist sans-serif typography
+Establish a restrained hierarchy between subheadings, definitions, explanations, formulas, and labels
+Use complete and grammatically correct sentences
+Keep labels short and place them close to the corresponding visual structures
+Ensure that all text is correctly spelled, clearly rendered, and large enough to read
+Do not generate meaningless pseudo-text, placeholder labels, or corrupted scientific terminology
+Never reduce the text to an extremely small font merely to include more information
+
+
+## Do not
+
+
+
+Do not use any background color other than pure white
+Do not use gray, beige, tinted, textured, transparent, or gradient-filled page backgrounds
+Do not place the content inside large colored cards, tinted panels, decorative frames, or artificial paper textures
+Do not create large continuous paragraphs or dense textbook-style columns
+Do not place a separate paragraph beside every minor visual element
+Do not fill every available area with text
+Do not shrink the illustrations to accommodate more theory
+Do not use many small, fragmented diagrams when the content can be shown through one large integrated illustration
+Do not shrink typography to accommodate additional information
+Do not create more than four major content sections
+Do not sacrifice diagram size, color intensity, whitespace, or visual hierarchy for exhaustive completeness
+Do not repeat the same information in the diagram, labels, and explanatory text
+Do not create a conventional poster with oversized headings, title banners, or rigid decorative columns
+Do not include section numbers, page numbers, figure numbers, or numbered headings unless explicitly requested
+Do not copy the poster layout, title structure, column arrangement, specific organelles, pathways, or literal text from any style-reference image
+Do not reproduce an existing Nature Portfolio figure; create an original scientific composition
+Avoid glossy plastic textures, heavy drop shadows, neon glows, lens effects, exaggerated depth, and cartoonish clipart
+Do not make the illustrations pale, translucent, blurry, desaturated, or visually weak
+Do not use colors so muted that biological structures merge into the white background
+Do not add decorative icons, background clutter, ornamental elements, or unrelated imagery
+Do not sacrifice scientific accuracy for visual attractiveness
+
+
+The final image should resemble a polished, visually rich scientific study note prepared for an advanced university textbook or a Nature Portfolio educational feature. Large and clearly colored scientific illustrations must dominate the composition. Short theoretical blocks should explain only the central mechanisms and interpretations. Prioritize scientific accuracy, large diagrams, moderately vivid academic colors, strong visual contrast, concise explanations, readable typography, and generous white space.

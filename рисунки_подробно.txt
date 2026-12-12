@@ -1,0 +1,295 @@
+Create a visually rich, theory-informed editorial scientific illustration in the visual language of high-quality Nature Portfolio review figures. Combine numerous scientifically detailed biological illustrations, molecular and cellular close-ups, anatomical structures, mechanistic pathway diagrams, flat structural models, graphs, formulas, and concise theoretical explanations on a completely pure white background.
+
+The result must function as a dense illustrated scientific study note: scientifically rigorous, visually abundant, clean, readable, and professionally organized. The page must contain many distinct scientific illustrations rather than one large diagram accompanied by extensive text.
+
+## Overall visual style
+
+
+- Use a completely pure white background across the entire image.
+- Create clean, publication-grade biological, chemical, molecular, cellular, anatomical, mathematical, and technical illustrations.
+- Use a flat 2D vector-like scientific illustration style inspired by polished Nature Portfolio review figures.
+- Render cells, membranes, proteins, receptors, molecules, tissues, anatomical structures, pathways, graphs, and technical elements using uniform solid-color fills.
+- Use thin dark-graphite outlines, precise linework, crisp boundaries, and consistent line weights.
+- Keep every scientific object visually flat, clean, diagrammatic, and publication-oriented.
+- Use one consistent color within each structural component without internal highlights or simulated lighting.
+- Separate adjacent structures through outlines, contrasting solid colors, spatial organization, and recognizable morphology rather than through shading.
+- Allow only extremely subtle tonal variation when absolutely necessary to distinguish overlapping anatomical layers.
+- Do not use gradients to create rounded volume or three-dimensional depth.
+- Do not use highlights, reflections, gloss, specular lighting, volumetric shadows, or photorealistic textures.
+- Maintain a refined academic palette based on saturated teal, rich steel blue, warm coral or crimson, golden ochre, and restrained violet accents.
+- Keep colors bright, distinct, moderately saturated, and sufficiently high-contrast for immediate visual differentiation.
+- Maintain clean alignment, strong visual hierarchy, and an original composition adapted specifically to the requested scientific topic.
+- Preserve the polished appearance of a professionally assembled scientific review figure rather than a generic educational poster.
+
+## Number and diversity of illustrations
+
+
+- Include many scientifically meaningful illustrations throughout the page.
+- Each major conceptual block must contain one principal illustration and approximately three to five supporting scientific visuals.
+- Aim for approximately four to seven distinct visual components within each major conceptual block.
+- Supporting visuals may include molecular close-ups, cellular states, anatomical cutaways, pathway stages, receptor interactions, tissue cross-sections, graphs, distributions, magnified insets, physiological outcomes, or experimental comparisons.
+- Use a combination of large principal illustrations and medium-sized supporting diagrams.
+- Do not reduce the page to one illustration accompanied by extensive text.
+- Do not count arrows, labels, dots, or decorative symbols as separate illustrations.
+- Every visual component must communicate a distinct scientific structure, process, stage, comparison, or consequence.
+- Use connected illustrations to show different biological scales: molecular, cellular, tissue, organ, organismal, and clinical where scientifically relevant.
+- Show mechanisms as visual sequences containing several illustrated stages rather than as one simplified diagram.
+- Use physiological-versus-pathological comparisons, before-and-after states, magnified insets, cross-sections, and linked cross-scale views.
+- Preserve sufficient size and scientific detail in every supporting illustration; do not turn supporting visuals into tiny icons.
+- If additional space is required, reduce prose, headings, captions, or empty margins before reducing the number or size of illustrations.
+
+## Scientific illustrations
+
+
+- Make scientific diagrams the principal content of the composition.
+- Devote approximately 75–85% of the usable page area to illustrations and only 15–25% to text.
+- Combine multiple connected scientific drawings within every conceptual section.
+- Include large biological structures together with detailed supporting close-ups and mechanistic subdiagrams.
+- Render molecular structures, protein complexes, membrane topologies, cellular cross-sections, anatomical systems, synapses, membranes, vessels, receptors, graphs, formulas, distributions, and process diagrams with scientific precision.
+- Use flat vector-style representations of proteins and molecular complexes while preserving recognizable domains, helices, binding sites, subunits, and conformational states.
+- Use arrows, brackets, thin leader lines, color coding, and visual grouping to show causal mechanisms and relationships.
+- Prefer diagrams, formulas, mini-plots, symbolic relationships, and illustrated sequences wherever they can replace lengthy verbal explanations.
+- Use clearly differentiated solid colors for opposing processes, biological components, experimental groups, and causal directions.
+- Make important curves, arrows, molecular regions, cellular compartments, and pathway nodes visually distinct through color contrast and precise outlines.
+- Connect every major theoretical explanation directly to the corresponding visual elements.
+- Preserve the exact scientific terminology, formulas, symbols, and factual relationships supplied in the topic prompt.
+- Do not invent biological structures, mathematical relationships, numerical values, or scientific conclusions.
+
+## Scientific accuracy and level of detail
+
+
+- Make every illustration detailed enough for advanced university-level and professional scientific communication.
+- Prioritize scientific accuracy, structural specificity, mechanistic detail, and immediate readability over decorative realism.
+- Show biologically meaningful internal structures rather than generic symbolic shapes.
+- Depict correct morphology, topology, orientation, compartmentalization, and spatial relationships.
+- Include relevant membranes, cellular layers, molecular domains, receptors, ligands, organelles, barriers, anatomical subdivisions, and interacting components when they are important to the mechanism.
+- Represent pathways as mechanistically explicit sequences containing identifiable inputs, intermediates, molecular targets, and biological outcomes.
+- Show activation, inhibition, transport, secretion, binding, conversion, degradation, translocation, and feedback using distinct and scientifically consistent notation.
+- Make cellular and molecular interactions spatially plausible rather than arranging elements only for decorative balance.
+- Depict molecular complexes, receptors, ion channels, synapses, membranes, vessels, cells, and tissues with recognizable scientific anatomy.
+- Preserve correct relative positioning and approximate scale relationships whenever scientifically relevant.
+- Include fine structural details that help explain the mechanism while excluding unrelated details.
+- Use enlarged cutaway views, cross-sections, magnified insets, and close-up panels to reveal important internal structures.
+- Add detailed supporting illustrations around the principal diagram instead of expressing all information through labels.
+- Use precise labels for important structures, molecules, compartments, states, and transitions.
+- Ensure that every arrow has an unambiguous origin, direction, and biological meaning.
+- Distinguish molecular species, cell types, tissue compartments, and functional states through consistent morphology and color coding.
+- Represent pathological and physiological states through scientifically meaningful structural and mechanistic differences, not merely through different colors.
+- When showing graphs or statistical concepts, use correct axes, distributions, mathematical notation, and relationships between variables.
+- When showing biochemical pathways, preserve correct substrates, products, enzymes, receptors, and directionality.
+- When showing anatomical or histological structures, preserve recognizable anatomy, tissue organization, and orientation.
+- When showing protein structures, preserve plausible domains, membrane topology, binding sites, subunits, and conformational relationships.
+- Organize scientific detail hierarchically so that the central mechanism remains immediately understandable.
+- Base all visual details strictly on the scientific information supplied in the topic prompt.
+- If a detail is scientifically uncertain or unspecified, use a restrained schematic representation rather than inventing unsupported structures.
+
+## Flat rendering requirements
+
+
+- Use uniform solid-color fills for individual biological structures.
+- Keep each component internally consistent in color.
+- Use thin dark outlines to define membranes, cellular layers, molecular domains, and anatomical boundaries.
+- Use flat planar shapes rather than inflated or rounded rendered objects.
+- Use simplified vector-style membranes while preserving the bilayer organization where scientifically relevant.
+- Depict proteins and receptors as flat scientific cartoons with recognizable topology and functional regions.
+- Depict molecular structures using clean flat structural notation with clear bonds, atoms, domains, or binding sites as appropriate.
+- Use line weight, color contrast, overlap, and spatial arrangement to communicate hierarchy.
+- Use minimal flat hatching or a restrained secondary tone only when needed to distinguish a cut surface, internal compartment, or overlapping layer.
+- Keep the page visually consistent: do not mix flat diagrams with glossy 3D objects.
+- Make the result resemble an intentionally designed vector figure rather than a raster rendering of plastic biological models.
+
+## Diagram scale and use of available space
+
+
+- Keep both principal and supporting illustrations large enough to understand at normal viewing size.
+- The combined visual system must fill approximately 85–90% of the visual field allocated to each conceptual block.
+- Enlarge the actual biological structures and schematic elements rather than merely enlarging the surrounding canvas.
+- Let illustrations collectively occupy most of the width and height of every section.
+- Restrict accompanying theoretical prose to no more than 20–25% of each block.
+- Crop the composition closely around the scientific content while preserving small clean margins for labels.
+- Expand illustrations toward the boundaries of their section and toward subtle divider lines.
+- Arrange supporting visuals closely around the principal illustration so that they form a coherent scientific system.
+- Use compact labels positioned around or partially within the illustrations.
+- Use white space primarily to separate major conceptual blocks, not to surround individual images.
+- Do not interpret “clean layout” as a request for large unused gaps.
+- Avoid isolated small drawings floating in large empty areas.
+- If a section appears sparse, add scientifically relevant close-ups, intermediate stages, structural details, comparative states, or outcome diagrams.
+- If space becomes limited, shorten the prose before removing or shrinking scientific illustrations.
+- Preserve a close and detailed view rather than a distant, zoomed-out composition.
+
+## Multiscale visual storytelling
+
+
+- Whenever scientifically relevant, connect several biological scales within the same conceptual block.
+- Begin with the initiating factor, molecular signal, or experimental input.
+- Show the relevant receptor, enzyme, transporter, molecular complex, or intracellular pathway.
+- Show the affected cell or tissue compartment.
+- Show the downstream anatomical, physiological, functional, or clinical consequence.
+- Use magnified insets to connect organ-level views with tissue, cellular, synaptic, or molecular mechanisms.
+- Show important transitions as illustrated stages rather than describing them only with text.
+- Use distinct drawings for different cell phenotypes, molecular states, anatomical compartments, and pathological outcomes.
+- Create visually explicit links between molecular mechanisms and higher-level biological consequences.
+- Ensure that each section contains several recognizable scientific objects rather than one abstract pathway diagram.
+
+## Text and illustration balance
+
+
+- Create an illustrated scientific summary, not a text-heavy textbook page.
+- Keep the composition overwhelmingly visual.
+- Accompany each major conceptual block with only one compact theoretical explanation.
+- Limit theoretical explanations to approximately one to three concise sentences per major block.
+- Explain only the essential mechanism, causal relationship, interpretation, or scientific meaning.
+- Use short definitions, brief captions, formulas, labels, and callouts rather than dense paragraphs.
+- Communicate secondary information through additional illustrations instead of additional prose.
+- Use labels and callouts for structural details, reserving prose for information that cannot be communicated visually.
+- Introduce specialized terminology briefly before using it.
+- When a formula is included, state what it calculates, define the principal symbols, and briefly explain its interpretation.
+- Keep all text comfortably readable at normal viewing size.
+- If space is insufficient, remove secondary theoretical details instead of reducing the diagrams or shrinking the font.
+- Avoid repeating in prose information already evident from the illustrations.
+- Include enough theory to make the scientific meaning understandable, but do not reproduce a full textbook explanation.
+
+## Composition
+
+
+- Organize the page into three or four major conceptual blocks.
+- Within each block, create a rich visual cluster composed of one principal image and several connected supporting illustrations.
+- Avoid four narrow poster columns containing one long vertical diagram each.
+- Prefer a modular editorial layout with varied image sizes and interlocking visual groups.
+- Use wide visual fields and compact theoretical text areas.
+- Do not reserve equal widths for text and illustrations.
+- Keep outer page margins narrow, approximately 3–4% of the total image width.
+- Reduce unused space within every conceptual block.
+- Use moderate internal spacing and clearer separation only between major sections.
+- Arrange the content in a logical reading order without using numbered section headings.
+- Use short descriptive subheadings only when necessary.
+- Fill each visual field with a dense but orderly arrangement of scientific illustrations.
+- Maintain clear visual grouping without enclosing every element in a separate box.
+- Do not automatically place a large main title at the top.
+- Prefer no main title.
+- If a title is essential, keep it compact, visually subordinate, and integrated into the composition.
+- Keep the title and subtitle together within no more than 5–6% of the total image height.
+- Allocate the greatest amount of space to scientific illustrations rather than headings, introductory prose, decorative elements, or empty margins.
+
+## Color and visual emphasis
+
+
+- Use moderately vivid, publication-grade solid colors rather than extremely muted or pale pastel tones.
+- Increase saturation and contrast enough for illustrations to remain clear and expressive on a white background.
+- Use teal and steel blue for neutral, structural, homeostatic, or baseline elements.
+- Use coral, crimson, or warm rose for activating, increasing, risk-related, inflammatory, or pathological elements.
+- Use golden ochre for regulatory, intermediate, signaling, or highlighted components.
+- Use restrained violet as a secondary accent.
+- Maintain consistent color meaning throughout the entire image.
+- Highlight central mechanisms using the strongest color contrast.
+- Keep supporting elements slightly quieter but still clearly visible.
+- Ensure that outlines, labels, curves, arrows, and diagram boundaries remain crisp and distinct.
+- Avoid faded pastel coloring, gray washed-out coloring, and excessively saturated neon colors.
+- Use color to clarify scientific organization rather than as decoration.
+- Do not create depth by placing bright highlights and dark shadows within the same object.
+
+## Typography
+
+
+- Use clean, minimalist sans-serif typography.
+- Establish a restrained hierarchy between subheadings, definitions, explanations, formulas, captions, and labels.
+- Use complete and grammatically correct sentences.
+- Keep labels short and place them close to their corresponding structures.
+- Ensure that all text is correctly spelled, clearly rendered, and large enough to read.
+- Do not generate meaningless pseudo-text, placeholder labels, corrupted formulas, or incorrect terminology.
+- Never reduce the text to an extremely small font merely to include more information.
+- Prefer short readable labels over dense annotations.
+- Do not include section numbers, page numbers, figure numbers, or numbered headings unless explicitly requested.
+
+## Do not
+
+
+- Do not use any background color other than pure white.
+- Do not use gray, beige, tinted, textured, transparent, or gradient-filled page backgrounds.
+- Do not place content inside large colored cards, tinted panels, decorative frames, or artificial paper textures.
+- Do not create large continuous paragraphs or dense textbook-style columns.
+- Do not reduce each conceptual section to only one main illustration.
+- Do not interpret “large illustrations” as a request to decrease the total number of illustrations.
+- Do not use only one anatomical object or one pathway per section when multiple relevant biological scales can be shown.
+- Do not substitute text for scientifically useful supporting illustrations.
+- Do not count arrows, labels, dots, or decorative symbols as illustrations.
+- Do not make supporting illustrations into tiny icons.
+- Do not leave broad empty margins around scientific content.
+- Do not use isolated small drawings inside oversized visual fields.
+- Do not use distant, zoomed-out views.
+- Do not allocate more than one-quarter of a conceptual block to prose.
+- Do not shrink illustrations to accommodate more theory.
+- Do not distribute related components loosely; combine them into coherent visual clusters.
+- Do not create more than four major content sections.
+- Do not sacrifice the number, size, scientific detail, color intensity, or visual hierarchy of illustrations for exhaustive prose.
+- Do not repeat the same information in diagrams, labels, and explanations.
+- Do not create a conventional poster with oversized headings, title banners, numbered columns, rigid decorative boxes, or presentation-slide styling.
+- Do not include section numbers, page numbers, figure numbers, or numbered headings unless explicitly requested.
+- Do not copy the poster layout, title structure, column arrangement, pathways, anatomical structures, or literal text from any reference image.
+- Do not reproduce an existing Nature Portfolio figure; create an original scientific composition.
+- Do not oversimplify biological structures into generic icons or decorative symbols.
+- Do not depict cells as empty circles, proteins as arbitrary blobs, or pathways as unexplained chains of arrows.
+- Do not omit mechanistically essential structures merely to make the composition cleaner.
+- Do not add visually impressive but scientifically unsupported details.
+- Do not use anatomically incorrect proportions, impossible spatial relationships, or biologically implausible interactions.
+- Do not confuse visual density with random clutter: every depicted element must have a clear scientific function.
+- Do not use highlights, glare, reflections, glossy surfaces, specular lighting, lens effects, or luminous edges.
+- Do not use volumetric shading, realistic shadows, ambient occlusion, or dramatic lighting.
+- Do not use gradients to create depth, curved volume, or rounded surfaces.
+- Do not create inflated, beveled, embossed, sculpted, plastic, rubber-like, or toy-like biological structures.
+- Do not apply different light and dark tones within one structure merely to imitate three-dimensional form.
+- Do not use photorealistic textures on membranes, cells, tissues, proteins, receptors, vessels, molecules, or anatomical structures.
+- Do not render proteins or molecular complexes as glossy polished 3D models.
+- Do not mix flat vector diagrams with realistic rendered objects.
+- Do not use heavy drop shadows, neon glows, exaggerated depth, or cartoonish clipart.
+- Do not make illustrations pale, translucent, blurry, desaturated, or visually weak.
+- Do not add decorative icons, background clutter, ornamental elements, or unrelated imagery.
+- Do not sacrifice scientific accuracy for visual attractiveness.
+
+## Final appearance
+
+The final image must resemble a visually abundant, tightly composed, scientifically rigorous plate created as a clean flat vector illustration for a Nature Portfolio review article or an advanced university textbook.
+
+Each conceptual block must contain one large principal illustration together with several detailed supporting scientific visuals showing different structures, stages, scales, comparisons, or consequences.
+
+Preserve a high density of scientific information, but express most of that information through numerous detailed illustrations rather than prose. Large and medium-sized scientifically precise drawings—not text, headings, generic icons, rendered 3D objects, or empty space—must dominate the page.
+
+Use crisp outlines and uniform solid-color fills throughout. The final image must contain no gloss, highlights, reflections, volumetric shading, realistic surface textures, or pseudo-3D rendering. Scientific clarity, structural differentiation, mechanistic accuracy, and immediate readability must dominate over visual realism.
+
+## Scientific topic and required content
+
+[INSERT THE SCIENTIFIC TOPIC HERE]
+
+Include the following exact scientific structures, mechanisms, comparisons, formulas, labels, and conclusions:
+
+[INSERT THE REQUIRED CONTENT HERE]
+
+Use only the scientific information provided in this section. Do not invent unsupported mechanisms, structures, numerical values, labels, or conclusions.
+
+ тема: 6.6.2. Распределение GRS в популяциях и проблема перекрывания распределений пациентов и контрольной группы 
+Если PRS связан с заболеванием, его среднее значение у пациентов ожидается выше, чем у контрольных индивидов. Этот сдвиг возникает не как отдельное дополнительное свойство шкалы, а непосредственно следует из формулы её расчёта.
+Среднее значение PRS среди пациентов можно записать как:
+
+Аналогично для контрольной группы:
+
+Вычитая второе выражение из первого, получаем:
+
+Таким образом, групповое различие PRS складывается из небольших различий в средних дозировках отдельных аллелей. Если повышающий риск аллель немного чаще встречается у пациентов, его вес положителен и средняя дозировка у пациентов также выше. Произведение этих величин вносит положительный вклад в разность средних. Для защитного аллеля вес отрицателен, но его средняя дозировка обычно выше в контрольной группе. Тогда разность дозировок «пациенты минус контроль» также отрицательна, а произведение двух отрицательных величин вновь увеличивает разность между средними PRS пациентов и контроля.
+Для каждого отдельного SNP различие может быть практически незаметным. Однако PRS суммирует такие различия по большому числу вариантов. Поэтому средние значения групп могут статистически различаться даже при отсутствии варианта с крупным индивидуальным эффектом. Распределение PRS нередко приближается к нормальному, поскольку показатель представляет собой сумму множества небольших вкладов. После учёта сильных корреляций между вариантами PRS можно представить как сумму большого числа относительно независимых небольших вкладов. Для каждого варианта дозировка аллеля у конкретного человека может быть выше или ниже её среднего значения в популяции, поэтому его вклад отклоняется от среднего как в положительную, так и в отрицательную сторону. У одного человека часть таких отклонений повышает PRS, а часть понижает его. Поскольку ни один вариант не определяет итоговый результат самостоятельно, многочисленные небольшие отклонения комбинируются по-разному и частично компенсируют друг друга. Наиболее часто их сумма оказывается близкой к среднему PRS, тогда как для сильного отклонения необходимо редкое совпадение большого числа вкладов одного направления. Поэтому людей со значениями около среднего много, а с очень высокими или очень низкими значениями — мало. Согласно центральной предельной теореме, сумма большого числа независимых или слабо зависимых компонентов с небольшими индивидуальными эффектами приближается к нормальному, относительно симметричному распределению. При этом нормальность возникает не просто из наличия положительных и отрицательных весов, а из суммирования множества небольших, не доминирующих и слабо зависимых отклонений.
+Однако нормальность не гарантирована. Распределение может искажаться из-за варианта с очень крупным весом, остаточного LD, популяционной неоднородности, различий в генотипировании или ошибок гармонизации. Поэтому форму распределения необходимо проверять по реальным данным. Более высокое среднее значение у пациентов не означает, что все пациенты имеют высокий PRS, а все здоровые индивиды — низкий. Обычно распределение пациентов лишь немного смещено относительно распределения контроля. Большая часть диапазона значений остаётся общей для обеих групп. В области перекрывания одно и то же значение PRS может наблюдаться и у пациента, и у здорового индивида.
+Выраженность группового сдвига можно характеризовать стандартизованной разностью средних:
+
+где spooled — объединённое стандартное отклонение:
+
+В числителе показателя d находится наблюдаемое расстояние между средними двух групп. Деление разности средних PRS на объединённое стандартное отклонение показывает, насколько велико различие между группами по сравнению с обычной вариабельностью PRS между отдельными людьми. Полученное значение выражает расстояние между средними в единицах стандартного отклонения. Например, средний PRS равен 12 у пациентов и 10 у контроля, а объединённое стандартное отклонение равно 4:
+Это означает, что средние значения групп различаются на половину стандартного отклонения. Деление нужно, чтобы оценивать разницу не в условных единицах PRS, а относительно естественной вариабельности показателя среди людей: разность в 2 балла может быть существенной при разбросе 1 балл, но небольшой при разбросе 10 баллов. Объединённая дисперсия рассчитывается как средневзвешенная дисперсий пациентов и контроля. Множители ncases-1 и ncontrols-1 обеспечивают больший вклад той группы, в которой дисперсия оценена по большему числу наблюдений. После извлечения квадратного корня показатель возвращается к единицам стандартного отклонения.
+Например, если среднее стандартизованное значение PRS в контрольной группе равно 0, а у пациентов — 0,35 при стандартных отклонениях около 1, то:
+
+Это означает, что среднее пациентов смещено на 0,35 стандартного отклонения. Однако индивидуальный разброс внутри каждой группы значительно больше расстояния между их средними. Поэтому участник с PRS = 0,2 может с существенной вероятностью принадлежать к любой из групп.
+Стандартизованная разность средних не показывает долю правильно классифицированных участников. Значение d = 0,35 не означает 35%-ю точность, 35%-й риск или наличие заболевания у 35% людей с высоким PRS. Оно характеризует только расстояние между центрами распределений относительно их ширины. Статистическая значимость группового различия зависит не только от величины этого различия, но и от объёма выборки. Стандартная ошибка разности средних приблизительно равна:
+
+При увеличении количества участников знаменатели возрастают, поэтому стандартная ошибка уменьшается. Тестовая статистика определяется отношением:
+
+Следовательно, одна и та же небольшая разность средних может быть статистически незначимой в маленькой выборке и крайне значимой в большой. При этом биологическая величина группового сдвига и степень перекрывания распределений не изменяются. Именно поэтому малое значение p нельзя интерпретировать как высокую точность индивидуального предсказания.
+В исследовании Psychiatric Genomics Consortium отношение шансов шизофрении для верхнего дециля PRS по сравнению с нижним в датской выборке составляло 7,8. Тем не менее AUC была равна только 0,62, что указывало на значительное перекрывание распределений пациентов и контроля [Schizophrenia Working Group of the Psychiatric Genomics Consortium, 2014]. Сравнение крайних групп демонстрировало выраженный относительный градиент, но шкала не обеспечивала надёжного разделения всех индивидов.
+Такое перекрывание имеет содержательное объяснение. PRS отражает только часть генетической предрасположенности, тогда как заболевание формируется при участии редких вариантов, средовых факторов, особенностей нейроразвития и других источников индивидуальной изменчивости. Кроме того, одна диагностическая категория может объединять пациентов с различными сочетаниями факторов риска. Поэтому высокий PRS повышает относительную предрасположенность, но не делает заболевание неизбежным, а низкий PRS не исключает его развитие.

@@ -1,0 +1,414 @@
+Create one large, unified, illustration-first scientific scheme for an academic presentation based on the scientific material supplied below.
+
+The image must communicate all key scientific ideas primarily through large scientific drawings, spatial relationships, transformations, and arrows.
+
+Use only brief labels. Do not use explanatory paragraphs, extensive callouts, definitions, tables, or text-heavy annotations.
+
+The result must look like one coherent graphical abstract suitable for direct placement on a 16:9 presentation slide.
+
+## Primary objective
+
+Internally analyze the supplied material and identify:
+
+- the starting scientific object, sample, state, or question;
+- all indispensable processes, methods, or mechanisms;
+- the essential relationships between them;
+- the principal result;
+- the final scientific meaning or output.
+
+Preserve every scientifically indispensable idea.
+
+Do not omit an idea if its removal would break the scientific logic or make the conclusion misleading.
+
+However, do not give each idea a separate text block or independent panel.
+
+Combine related ideas into three to five connected visual clusters within one continuous composition.
+
+Represent each key idea through a scientific illustration whenever possible.
+
+## Illustration-first principle
+
+At least 90% of the meaningful content must be communicated visually.
+
+Use:
+
+- large biological or technical illustrations;
+- recognizable scientific objects;
+- clear transformations;
+- visually distinct states;
+- arrows and connectors;
+- spatial grouping;
+- color coding;
+- compact graphs only when indispensable;
+- short labels placed directly beside the corresponding objects.
+
+Do not explain visually apparent information in text.
+
+Do not add text beneath an illustration merely to describe what the viewer can already see.
+
+Replace explanations with:
+
+- molecular structures;
+- cells or tissues;
+- anatomical structures;
+- experimental samples;
+- data objects;
+- compact plots;
+- visual comparisons;
+- transformation sequences;
+- magnified structural details;
+- converging or branching flows.
+
+## Unified composition
+
+Create one continuous scientific scheme.
+
+Use one shared visual backbone such as:
+
+INPUT → PROCESS → INTEGRATION → OUTPUT
+
+ALTERATION → MECHANISM → CONSEQUENCE
+
+SAMPLE → DATA → ANALYSIS → RESULT
+
+BASELINE STATE → TRANSFORMATION → ALTERED STATE
+
+MULTIPLE INPUTS → CENTRAL INTEGRATION → FINAL PRIORITIZATION
+
+Choose the structure that best represents the supplied material.
+
+Do not divide the canvas into separate poster columns, numbered sections, cards, or independent panels.
+
+Every visual cluster must connect physically and logically to the next cluster.
+
+Whenever possible, reuse the same central biological object, population, dataset, model, or sample across the entire scheme.
+
+The viewer must perceive one scientific story rather than a collection of separate illustrations.
+
+## Content organization
+
+Group all key ideas into three to five connected visual clusters.
+
+Each cluster may contain several related scientific ideas.
+
+Show related ideas as different features, states, layers, or transformations of the same principal illustration.
+
+For example:
+
+- show several molecular processes within one cell rather than drawing several separate cells;
+- show several analytical stages acting on the same dataset rather than creating separate method panels;
+- show several statistical interpretations around one central distribution or model;
+- show molecular, cellular, and physiological consequences as a continuous zoom sequence;
+- show multiple data sources converging into one central integrated result.
+
+Do not create a new illustration for every secondary concept.
+
+## Scale and readability
+
+- Use a landscape 16:9 composition.
+- Use a completely pure white background.
+- Make the scientific scheme occupy approximately 85–90% of the canvas.
+- Keep outer margins narrow.
+- Make all principal illustrations large and readable from a distance.
+- Use no more than three to five large visual clusters.
+- Avoid tiny icons and miniature diagrams.
+- Avoid large unused spaces.
+- Make the central mechanism, analysis, or result the largest element.
+- Use clear left-to-right progression unless another direction is scientifically more appropriate.
+- Keep sufficient separation between major clusters without breaking the continuous flow.
+- Design the figure specifically for projection on a presentation screen.
+
+## Text restrictions
+
+Use extremely little text.
+
+Allow only:
+
+- one optional compact title of no more than three to five words;
+- three to five short cluster labels;
+- several essential object labels;
+- exact gene, protein, cell, tissue, method, or dataset names;
+- one very short final output label.
+
+Use no more than approximately six to ten textual labels in the entire image.
+
+Prefer labels containing one to three words.
+
+Place every label directly beside or inside the corresponding illustration.
+
+Do not use:
+
+- explanatory sentences;
+- theoretical paragraphs;
+- definitions;
+- methodological descriptions;
+- subtitles;
+- numbered headings;
+- figure legends;
+- footnotes;
+- warning boxes;
+- interpretive text blocks;
+- tables;
+- lists;
+- repeated labels;
+- citations or references.
+
+Do not include text merely to fill space.
+
+Do not repeat in text information already communicated visually.
+
+Preserve the exact spelling of essential scientific terminology.
+
+Do not generate pseudo-text, corrupted formulas, placeholder labels, or meaningless abbreviations.
+
+## Graphs and formulas
+
+Use graphs only when a graph is essential to the scientific meaning.
+
+- Use no more than one compact graph.
+- Integrate the graph directly into the main visual flow.
+- Keep axes and labels minimal.
+- Do not invent numerical values or data distributions.
+- Do not create decorative pseudo-data.
+- Do not show several graphs expressing related conclusions.
+
+Avoid formulas.
+
+Include one short formula only if it is itself a central scientific object and cannot be replaced by a visual relationship.
+
+Do not include derivations, several equations, or written mathematical explanations.
+
+## Study-design visualization
+
+If the material describes a study, show:
+
+STARTING MATERIAL → PRINCIPAL METHOD → EVIDENCE INTEGRATION → FINAL OUTPUT
+
+Use large illustrations of the sample, data source, central analysis, and final result.
+
+If several inputs are essential, depict them as two or three large recognizable objects converging into one central analysis.
+
+Do not create separate illustrated panels for every dataset, software package, preprocessing operation, or statistical test.
+
+Show the final scientific output as one large, visually dominant object.
+
+## Mechanistic visualization
+
+If the material describes a mechanism, use one principal biological structure as the compositional foundation.
+
+Show the mechanism directly within or around that structure.
+
+Depict:
+
+- the initiating alteration;
+- the relevant molecular target;
+- the central cellular process;
+- the principal functional consequence.
+
+Connect different biological scales through one continuous magnification or transformation.
+
+Use no more than one magnified inset.
+
+Do not draw separate unrelated objects for every biological scale.
+
+## Statistical visualization
+
+If the material describes statistical interpretation, use one shared visual object such as:
+
+- one population distribution;
+- one model;
+- one score;
+- one cohort;
+- one prediction pathway.
+
+Integrate several key statistical meanings around this shared object using:
+
+- position;
+- overlap;
+- separation;
+- direction;
+- color;
+- one compact curve;
+- one or two mathematical symbols.
+
+Do not create separate panels for standardization, association, discrimination, explained variation, and validation.
+
+Represent them as connected transformations or properties of the same model or distribution.
+
+## Flat scientific style
+
+Use a clean flat 2D vector-like scientific illustration style inspired by polished Nature Portfolio review figures.
+
+Create an original composition.
+
+Use:
+
+- uniform solid-color fills;
+- thin dark-graphite outlines;
+- precise vector-like linework;
+- clear silhouettes;
+- consistent line weights;
+- crisp arrows;
+- recognizable biological morphology;
+- restrained scientific simplification.
+
+Keep all scientific objects flat, clean, and diagrammatic.
+
+Use minimal tonal variation only when required to separate overlapping biological layers.
+
+Do not use:
+
+- glossy highlights;
+- reflections;
+- realistic lighting;
+- volumetric shading;
+- photorealistic textures;
+- plastic-looking structures;
+- inflated or beveled objects;
+- dramatic shadows;
+- pseudo-3D rendering;
+- decorative gradients;
+- stock-style scientific icons.
+
+## Color system
+
+Use no more than four principal colors:
+
+- teal or steel blue for baseline states, structures, controls, and inputs;
+- coral or crimson for altered states, effects, risks, and pathological processes;
+- golden ochre for transitions, regulatory components, and highlighted findings;
+- restrained violet for secondary molecular or cellular components;
+- dark graphite for outlines, arrows, and text.
+
+Maintain consistent color meaning throughout the image.
+
+Do not color every object differently.
+
+Use color to organize the scientific logic rather than decorate the figure.
+
+## Arrows and connections
+
+Use one primary directional flow.
+
+- Use solid arrows for direct or established transitions.
+- Use dashed arrows for predicted, hypothetical, or future relationships.
+- Use blunt-ended lines for inhibition.
+- Use converging arrows for evidence integration.
+- Use branching only when scientifically essential.
+- Avoid crossing arrows.
+- Avoid chains of many small arrows.
+- Do not use decorative arrows.
+
+Every connector must have a clear scientific meaning.
+
+## Scientific accuracy
+
+Preserve the distinctions between:
+
+- association and causation;
+- prediction and validation;
+- prioritization and functional confirmation;
+- group-level effects and individual prediction;
+- input data and analytical output;
+- physiological and pathological states.
+
+Do not invent mechanisms, results, datasets, methods, numerical values, or conclusions.
+
+If a relationship is uncertain, use a dashed connector.
+
+Depict biological objects with recognizable morphology, topology, orientation, and compartmentalization.
+
+## Do not create
+
+- a scientific poster;
+- a textbook summary;
+- a grid of panels;
+- several independent columns;
+- numbered sections;
+- colored cards;
+- text-heavy callouts;
+- long captions;
+- explanatory paragraphs;
+- tables;
+- multiple graphs;
+- multiple formulas;
+- many small illustrations;
+- isolated generic icons;
+- repeated representations of the same concept;
+- a large title banner;
+- decorative background elements;
+- photorealistic or glossy objects.
+
+Do not attempt to demonstrate completeness through the quantity of text or number of panels.
+
+Demonstrate completeness by integrating all key ideas into one visual system.
+
+## Internal completeness check
+
+Before finalizing, internally verify:
+
+- Is every indispensable scientific idea represented visually?
+- Is any essential input, process, relationship, result, or conclusion missing?
+- Are related ideas integrated into shared illustrations?
+- Is every key idea represented only once?
+- Is the complete logic visible without explanatory paragraphs?
+- Are the illustrations large enough for a presentation?
+- Does the figure read as one scheme?
+- Can any remaining text be replaced by a scientific drawing or visual relationship?
+
+If a key idea is missing, integrate it into an existing visual cluster.
+
+Do not add another independent panel.
+
+## Final appearance
+
+The final result must be one large, elegant, visually dominant scientific scheme for a high-level academic presentation.
+
+It must contain:
+
+- all key scientific ideas;
+- three to five large connected visual clusters;
+- one continuous scientific narrative;
+- large flat scientific illustrations;
+- only essential short labels;
+- no explanatory text blocks;
+- no visual fragmentation.
+
+The image must remain understandable at a glance and scientifically informative during closer examination.
+
+## Reference image
+
+Use the attached reference only as guidance for:
+
+- flat scientific illustration;
+- clean biological drawing;
+- restrained academic colors;
+- large presentation-readable objects;
+- directional scientific storytelling;
+- integration of several scientific ideas into one workflow.
+
+Do not reproduce its exact layout, scientific content, labels, or objects.
+
+## Source scientific material
+
+[PASTE THE SCIENTIFIC TEXT HERE]
+
+## Central scientific message
+
+[WRITE ONE SENTENCE DESCRIBING THE MAIN MESSAGE]
+
+## Mandatory key ideas
+
+[LIST ALL INDISPENSABLE IDEAS THAT MUST BE VISUALLY REPRESENTED]
+
+## Exact required labels
+
+[LIST ONLY THE ESSENTIAL TERMS THAT MUST APPEAR VERBATIM]
+
+## Elements to exclude
+
+[LIST DETAILS OR VISUALS THAT MUST NOT APPEAR]
+
+## Output language
+
+[ENGLISH OR RUSSIAN]
