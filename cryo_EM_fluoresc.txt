@@ -1,0 +1,31 @@
+Generate an exceptionally realistic and scientifically accurate microscopy image of [BIOLOGICAL SPECIMEN] demonstrating [BIOLOGICAL PROCESS OR PATHOLOGICAL CONDITION].
+
+**Microscopy parameters:**
+- Imaging modality: [bright-field / confocal fluorescence / epifluorescence / phase-contrast / TEM / SEM].
+- Specimen preparation: [SPECIMEN PREPARATION].
+- Staining or molecular markers: [STAINS OR FLUORESCENT MARKERS].
+- Magnification: [MAGNIFICATION].
+- Field of view: consistent with the selected microscopy technique and magnification.
+
+**Biological accuracy:**
+- Preserve authentic cellular morphology, tissue architecture, subcellular organization and relative structural dimensions.
+- Represent nuclei, cytoplasm, membranes, organelles and extracellular structures only when they are resolvable using the selected technique.
+- Accurately reproduce the morphology and spatial distribution of the investigated cell types.
+- Include realistic biological heterogeneity, natural variation in cell size and shape, and nonuniform cellular organization.
+- Reproduce staining specificity and signal localization according to the molecular targets.
+- Represent pathological alterations without exaggeration or invented cellular structures.
+
+**Optical and acquisition realism:**
+- Scientifically plausible resolution, contrast, depth of field and optical blur.
+- Subtle acquisition noise and realistic background signal.
+- For fluorescence microscopy, use physically plausible fluorophore emission colors and realistic signal intensity.
+- For histological microscopy, reproduce authentic stain colors and tissue texture.
+- For electron microscopy, reproduce realistic electron-density contrast and ultrastructural detail.
+
+**Visual quality:**
+- High-resolution, publication-quality scientific micrograph.
+- Natural, detailed and biologically plausible appearance.
+- No artificial glow, decorative coloring, excessive saturation, painterly textures or CGI-like structures.
+- No titles, labels, arrows, panels or watermarks.
+
+The image should resemble an authentic experimental micrograph published in Nature Methods, Nature Neuroscience or Cell, while remaining a synthetic educational visualization.

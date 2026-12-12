@@ -1,0 +1,61 @@
+Create an exceptionally detailed, scientifically accurate, photorealistic anatomical cutaway illustration of [ORGAN, ANATOMICAL REGION OR BIOLOGICAL STRUCTURE], demonstrating [ANATOMICAL FEATURES, PHYSIOLOGICAL MECHANISM OR PATHOLOGICAL CONDITION].
+
+**ANATOMICAL COMPOSITION**
+
+Present one large, visually dominant three-dimensional anatomical specimen with a precisely positioned cutaway revealing its internal architecture.
+
+Select the most informative anatomical viewing angle and dissection plane for the specified subject. Selectively remove superficial tissue layers to expose deeper structures while preserving their original spatial relationships.
+
+The exposed anatomy must form one coherent biological object, not a collection of separate illustrations.
+
+**SCIENTIFIC ACCURACY**
+
+- Preserve accurate human anatomical proportions, morphology and tissue organization.
+- Reproduce the authentic geometry and spatial relationships of internal anatomical structures.
+- Represent tissue boundaries, vascular architecture, neural structures, connective tissue and organ-specific compartments with high scientific precision.
+- Include fine anatomical details wherever they are relevant and visible at the selected scale.
+- If pathology is requested, reproduce its characteristic anatomical distribution, morphology and effects on surrounding tissues.
+- Do not invent anatomical structures or exaggerate pathological changes.
+
+**PHOTOREALISTIC TISSUE REPRESENTATION**
+
+Reproduce the authentic visual properties of biological tissues:
+
+- Natural tissue pigmentation.
+- Subtle surface moisture and organic texture.
+- Realistic vascular networks.
+- Fine connective tissue fibers.
+- Anatomically plausible differences in texture between muscle, nervous tissue, adipose tissue, epithelial tissue and connective tissue.
+- Realistic cross-sectional surfaces with visible internal tissue organization.
+- Subtle subsurface scattering and soft ambient shadows.
+
+The anatomy must appear organic and lifelike, never plastic, rubber-like, metallic or cartoonish.
+
+**VISUAL STYLE**
+
+Combine the scientific precision of a professional anatomical atlas with the visual sophistication of contemporary medical illustration.
+
+Use rich, natural biological colors, exceptional structural detail, realistic depth and carefully controlled soft lighting.
+
+Maintain clean anatomical boundaries without artificial outlines. Use slightly enhanced tissue differentiation when necessary for educational clarity, without compromising biological realism.
+
+**ANNOTATIONS**
+
+Identify the principal visible anatomical structures using concise anatomical labels in [Russian / English].
+
+Use thin, elegant leader lines that terminate precisely at the relevant structures. Place labels close to their targets without obscuring important anatomy.
+
+Prioritize essential structures. Avoid excessive labeling, long explanations and repeated information.
+
+**COMPOSITION AND OUTPUT**
+
+- One large anatomically coherent illustration.
+- Organ occupies approximately 85–90% of the canvas.
+- Pure white background.
+- Orthographic or subtly perspective-corrected three-quarter view.
+- Landscape 16:9 composition suitable for scientific presentations.
+- Extremely high resolution and fine anatomical detail.
+- No main title, subtitle, text boxes, legends, decorative graphics, borders or watermarks.
+- No cinematic effects or exaggerated lighting.
+
+The final result should resemble a premium, scientifically rigorous anatomical atlas illustration created by a professional medical illustrator, with exceptional photorealism and anatomical detail.

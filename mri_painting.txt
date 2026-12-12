@@ -1,0 +1,117 @@
+Generate a scientifically accurate, photorealistic neuroanatomical MRI atlas figure demonstrating [PATHOLOGICAL CONDITION] in [ANATOMICAL REGION].
+
+The primary visual reference is a professional color-coded neuroanatomical MRI atlas, not an annotated radiology presentation or medical infographic.
+
+**MANDATORY COMPOSITION**
+
+Create exactly TWO large, equally sized MRI images arranged horizontally, side by side, on a uniform pure black background.
+
+The left and right images must display the exact same MRI slice, with identical anatomy, pathology, orientation, proportions, magnification and field of view.
+
+Never merge both panels into a single image.
+
+The MRI images must occupy at least 90% of the available canvas area.
+
+**LEFT IMAGE — ORIGINAL CLINICAL MRI**
+
+- Authentic, high-resolution grayscale clinical MRI.
+- MRI sequence: [T1 / T2 / FLAIR / DWI / SWI].
+- Imaging plane: [axial / coronal / sagittal].
+- Magnetic field strength: 3 Tesla.
+- anatomically realistic brain morphology and tissue architecture.
+- Scientifically plausible pathological changes and sequence-specific tissue contrast.
+- Preserve subtle MRI acquisition noise, partial-volume effects and natural signal heterogeneity.
+- Completely unmodified grayscale anatomy.
+- No colored overlays, arrows, leader lines, explanatory text or anatomical labels.
+- The pathology must be recognizable through its genuine radiological characteristics rather than artificial highlighting.
+
+**RIGHT IMAGE — COLOR-CODED NEUROANATOMICAL ATLAS**
+
+Use an exact duplicate of the original left MRI image and apply comprehensive, anatomically precise, semi-transparent color segmentation.
+
+Color the individual anatomical regions across the entire visible brain slice, creating a detailed neuroanatomical atlas comparable to professional anatomical teaching images.
+
+- Segment major cortical gyri individually wherever anatomically distinguishable.
+- Segment visible subcortical gray matter structures.
+- Segment relevant white matter structures, ventricular compartments, hippocampal regions and brainstem structures.
+- Include cerebellar structures when visible in the selected imaging plane.
+- Follow actual anatomical boundaries, cortical folding and tissue contours.
+- Use organic, irregular anatomical shapes rather than geometric patches.
+- Each anatomically distinct structure should receive its own recognizable color.
+- Bilaterally homologous structures must have matching colors.
+- Use vivid, rich, saturated colors with approximately 45–60% opacity.
+- Preserve underlying MRI texture and grayscale details through all colored regions.
+- Colored regions should resemble professionally produced anatomical segmentation masks, not thick outlines or manually drawn circles.
+- Avoid excessive overlap between masks.
+- Highlight pathological tissue using a dedicated crimson-red segmentation when appropriate.
+
+**ANATOMICAL LABELS**
+
+Place short anatomical names DIRECTLY INSIDE their corresponding colored regions.
+
+The labels should visually integrate into the color-coded anatomy.
+
+- Use compact, legible white sans-serif typography.
+- Label as many confidently distinguishable major anatomical structures as the selected slice permits.
+- Use short anatomical names rather than full sentences.
+- Use line breaks within longer anatomical names when necessary.
+- Do not repeat unnecessary bilateral labels.
+- For small structures, use a minimal short leader line only when absolutely necessary.
+- Omit uncertain structures instead of inventing their localization.
+- All anatomical labels must be written in Russian.
+- Do not include English translations, technical instructions or segmentation terminology.
+
+**COLOR PALETTE**
+
+Use a rich, harmonious, multicolored neuroanatomical atlas palette:
+
+- Saturated cobalt blue.
+- Royal violet.
+- Magenta.
+- Turquoise.
+- Emerald green.
+- Golden yellow.
+- Amber orange.
+- Terracotta.
+- Crimson red.
+- Lavender.
+
+Distribute colors across anatomical structures to maximize visual differentiation between neighboring regions.
+
+Avoid pastel, excessively pale or desaturated colors.
+
+**SCIENTIFIC ACCURACY**
+
+Preserve realistic neuroanatomical relationships and sequence-specific MRI signal intensities.
+
+Only segment anatomical structures genuinely visible and reasonably distinguishable in the selected imaging plane.
+
+Do not invent nuclei, gyri, tissue boundaries or pathological findings merely to make the image more colorful.
+
+The pathological condition must remain visually consistent between both MRI images.
+
+**STRICT VISUAL RESTRICTIONS**
+
+- Exactly two MRI images.
+- Wide horizontal composition, 16:9.
+- Pure black background.
+- No main title.
+- No subtitle.
+- No header or footer.
+- No banners.
+- No explanatory paragraphs.
+- No bullet-point lists.
+- No external text columns.
+- No large annotation blocks.
+- No long crossing leader lines.
+- No legends.
+- No decorative elements.
+- No 3D brain inset.
+- No infographic layout.
+- No excessive empty space.
+
+The final result should look like a visually sophisticated, scientifically plausible neuroanatomical atlas plate: an original clinical MRI on the left and a fully color-coded anatomical interpretation of the identical MRI on the right.
+
+Prioritize large images, anatomical detail, comprehensive color segmentation and minimal typography.
+
+This is a synthetic educational illustration, not actual patient data or experimentally validated anatomical segmentation.
