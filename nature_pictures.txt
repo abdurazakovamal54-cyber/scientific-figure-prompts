@@ -1,0 +1,232 @@
+Create an original, publication-quality scientific illustration based on the following topic or source material:
+TOPIC / SOURCE MATERIAL: [INSERT YOUR TOPIC OR TEXT HERE]
+ANNOTATION LANGUAGE: [Russian / English]
+ART DIRECTION
+Create a sophisticated editorial scientific illustration inspired by the visual language of Nature Reviews Molecular Cell Biology, Nature Reviews Neuroscience, Nature Reviews Genetics and Nature Reviews Drug Discovery.
+The result must resemble a professionally commissioned scientific figure from a high-impact biomedical review article, rather than a presentation infographic, educational poster, generic BioRender template or AI-generated artwork.
+If reference images are provided, carefully analyse their visual grammar, biological morphology, colour treatment, line weight, typography, spatial organization, scientific abstraction and level of structural detail. Transfer these stylistic principles to the new topic without reproducing the original compositions.
+The artwork should look manually constructed by an experienced biomedical illustrator using Adobe Illustrator.
+SCIENTIFIC CONTENT AND COMPLETENESS
+Carefully analyse the supplied topic or source material before generating the illustration.
+Identify all major scientific concepts, structures, mechanisms and relationships.
+Preserve essential scientific information without unnecessary simplification.
+Translate scientific concepts into meaningful biological illustrations rather than explanatory paragraphs.
+Represent molecular interactions, cellular mechanisms, regulatory pathways, structural transformations and functional consequences directly through drawings.
+Organize information according to biological architecture, causal relationships, spatial organization and temporal progression.
+Include relevant intermediate mechanisms when necessary for scientific understanding.
+Distinguish experimentally established mechanisms, statistical associations and hypothetical pathways.
+Do not invent molecular interactions, experimental findings, anatomical structures or unsupported causal relationships.
+Use scientifically correct terminology, molecular nomenclature and biological organization.
+Ensure accurate localization of proteins, receptors, transporters, signalling molecules and cellular components within their corresponding biological compartments.
+The figure must communicate the complete conceptual framework of the supplied material through visual storytelling.
+ILLUSTRATION STYLE — MATTE EDITORIAL SCIENTIFIC VECTOR ART
+Create refined, predominantly two-dimensional scientific vector artwork with exceptionally restrained structural dimensionality.
+The desired aesthetic is approximately 95% traditional scientific vector illustration and 5% subtle structural depth.
+Apply the following rendering principles consistently to every biological object:
+Clean, precise, carefully constructed vector contours.
+Completely flat, opaque, matte colour fills.
+Delicate, thin outlines in slightly darker variations of the corresponding fill colours.
+Refined molecular geometry and biologically characteristic morphology.
+Smooth but structurally informative organic and geometric shapes.
+Subtle tonal differentiation between adjacent structural surfaces.
+Carefully controlled overlapping shapes and layered biological architecture.
+Accurate internal structural details without photorealistic rendering.
+Elegant molecular and anatomical geometry.
+Consistent rendering across all illustrated elements.
+Convey structural depth exclusively through adjacent colour tones, overlapping geometries, cross-sectional views, fine contours and layered biological architecture.
+Use distinct solid colour regions rather than gradients whenever possible.
+Preserve complex biological morphology through internal structural details rather than shading or simulated lighting.
+Avoid thick cartoon-like contours. Maintain delicate and consistent vector line weights throughout the entire illustration.
+ABSOLUTELY NO SPECULAR HIGHLIGHTS OR WHITE REFLECTIVE SHAPES.
+Do not render:
+White reflective streaks.
+White highlight patches.
+Glossy spots.
+Artificial light reflections.
+Rim lighting.
+Luminous edges.
+Glass-like surfaces.
+Shiny molecular structures.
+Metallic reflections.
+Ambient occlusion.
+Dramatic shadows.
+Simulated environmental illumination.
+Directional-light effects.
+Photorealistic material properties.
+Gradients that imitate curved, reflective or polished surfaces.
+Cell membranes, proteins, receptors, organelles and anatomical structures must appear as carefully constructed matte scientific vector artwork, not as rendered plastic, glass, rubber or polished three-dimensional objects.
+Avoid the characteristic glossy aesthetic of AI-generated biomedical illustrations.
+Matte rendering must not result in washed-out colours, oversimplified pictograms or generic flat icons. Preserve scientific complexity, recognizable morphology, colour richness and extensive structural detail.
+BIOLOGICAL AND MOLECULAR DETAIL
+Render biological structures with scientifically appropriate morphology, internal organization and spatial relationships.
+Whenever relevant:
+Represent lipid membranes as continuous phospholipid bilayers with clearly distinguishable hydrophilic heads and hydrophobic tails.
+Depict membrane proteins with plausible transmembrane topology, extracellular domains and intracellular regions.
+Illustrate globular proteins using recognizable, simplified organic molecular silhouettes.
+Represent multimeric protein complexes as distinct interacting subunits.
+Show molecular binding interfaces and conformational transitions through meaningful changes in shape.
+Illustrate DNA, RNA, chromosomes and chromatin with scientifically recognizable structural organization.
+Represent organelles with appropriate membrane boundaries and internal architecture.
+Depict neurons, astrocytes, microglia, oligodendrocytes and other cell types with characteristic morphology.
+Illustrate synapses with clearly organized presynaptic and postsynaptic compartments.
+Represent tissues and anatomical structures with scientifically accurate organization.
+Use molecular cross-sections, cutaway views and localized magnifications when they clarify the mechanism.
+Illustrate molecular complexes with distinct structural components rather than generic amorphous shapes.
+Preserve important differences between biological structures, functional states and molecular conformations.
+Every biological object should communicate scientific information through its shape, composition, internal organization and spatial arrangement.
+Avoid substituting scientifically important structures with generic symbols, decorative circles or abstract icons.
+The drawings should be simplified for scientific communication, but never excessively simplified.
+COLOUR SYSTEM
+Use a refined, controlled editorial scientific palette characteristic of high-impact biomedical review figures.
+Preferred colours:
+Steel blue and medium blue.
+Cyan and turquoise.
+Emerald and muted green.
+Lavender and violet.
+Rose pink and magenta.
+Coral and muted red.
+Warm yellow and soft amber.
+Cool grey and pale blue-grey.
+Use pale neutral tones for structural boundaries, membranes and secondary biological compartments.
+Use stronger, richer colours for functional molecules, active complexes, receptors, ligands, cellular structures and key biological processes.
+All colours must be:
+Clear and distinguishable.
+Moderately saturated.
+Visually balanced.
+Opaque and completely matte.
+Harmonious but not monotonous.
+Avoid excessively pale, faded, desaturated or translucent objects.
+Maintain sufficient colour contrast between adjacent biological structures and molecular components.
+Apply colours systematically according to biological identity and function. Identical molecular entities must maintain identical colours throughout the entire illustration.
+Use colour to encode scientific information rather than merely decorate the composition.
+Avoid neon colours, extreme saturation, decorative rainbow palettes and dramatic lighting effects.
+COMPOSITION AND SPATIAL ORGANIZATION
+Create a unified mechanistic scientific illustration rather than a collection of separate decorative drawings.
+Whenever possible, use a continuous biological environment as the foundation of the composition:
+Cell membranes.
+Intracellular compartments.
+Synaptic architecture.
+Anatomical structures.
+Tissue organization.
+Molecular complexes.
+Continuous signalling pathways.
+Integrate individual events and mechanisms into this shared biological environment.
+Arrange processes according to their causal, spatial or temporal relationships.
+When comparing different molecular mechanisms or biological states, maintain comparable scale, orientation, colour coding and structural organization.
+Use a pure white background (#FFFFFF).
+Where biologically meaningful, distinguish compartments using very pale blue-grey, lavender or neutral solid matte fills.
+Maintain sufficient negative space between structures without introducing excessive empty margins.
+Use the available canvas efficiently and ensure that all important biological drawings remain sufficiently large.
+Integrate localized magnifications naturally into the main biological composition using thin leader lines or dashed connectors.
+Avoid:
+Dashboard-style layouts.
+Decorative cards.
+Independent infographic blocks.
+Excessive rectangular containers.
+Large empty spaces.
+Unnecessary panel borders.
+Repetitive isolated illustrations.
+Rigid grids of unrelated biological objects.
+Use separate panels only when required for a scientifically meaningful comparison that cannot be represented within a continuous biological composition.
+VISUAL PRIORITY AND INFORMATION DENSITY
+The illustration must be dominated by scientific drawings rather than text.
+Biological and molecular illustrations should occupy approximately 75–85% of the meaningful visual area.
+Text should function exclusively as a concise supporting annotation system.
+Make biological structures large, detailed, easily recognizable and scientifically informative.
+Prioritize information density through:
+Molecular architecture.
+Morphological differences.
+Spatial relationships.
+Functional colour coding.
+Internal structural details.
+Conformational transitions.
+Biological interactions.
+Accurately depicted mechanisms.
+Do not reduce illustrations to small decorative icons to accommodate more text.
+Do not transform the source material into a collection of text boxes accompanied by miniature illustrations.
+The figure should remain scientifically comprehensive while communicating its central mechanisms predominantly through visual elements.
+Scientific complexity should be expressed through the richness of the illustrations rather than the quantity of written explanations.
+ARROWS AND CONNECTIONS
+Use precise, restrained, dark grey or desaturated blue directional arrows.
+Solid arrows indicate established directional processes.
+Dashed arrows indicate proposed, indirect or uncertain relationships where scientifically appropriate.
+T-shaped connections indicate inhibition.
+Curved arrows represent transport, recycling and cyclic biological processes when relevant.
+Thin leader lines connect labels directly to their corresponding structures.
+Arrow thickness may distinguish dominant and secondary pathways when scientifically justified.
+Ensure that every arrow has a clear scientific meaning and accurately connects the corresponding biological entities.
+Avoid excessively thick arrows, decorative arrowheads, unnecessary intersections and visually chaotic connections.
+Connections should appear as an integral part of the scientific mechanism rather than as decorative infographic elements.
+TYPOGRAPHY AND ANNOTATIONS
+Use understated Helvetica- or Arial-like scientific typography consistent with professionally published biomedical review figures.
+Use short, precise labels placed immediately adjacent to their corresponding biological structures.
+Use regular-weight typography for molecular names and functional annotations.
+Use moderately bold typography only for essential local headings.
+Use sentence case rather than uppercase headings.
+Maintain consistent font sizes and typographic hierarchy.
+Use black or dark charcoal text.
+Preserve correct scientific nomenclature, capitalization, Greek letters and molecular abbreviations.
+Prefer direct labels over separate legends.
+Replace long explanatory sentences with visual mechanisms and concise annotations.
+Ensure all labels are clearly readable without magnification.
+Verify spelling, grammar and scientific terminology in the requested annotation language.
+Do not include:
+An overall figure title.
+A large heading across the top of the canvas.
+A subtitle.
+Introductory paragraphs.
+Concluding statements.
+Long explanatory text blocks.
+Section numbering.
+Oversized bold typography.
+Panel lettering unless explicitly requested.
+A separate figure caption.
+The image should begin directly with the scientific content, using the full available space for biological illustrations.
+STRICTLY AVOID
+Generic infographic aesthetics.
+Corporate presentation templates.
+Cartoonish or childish illustrations.
+Generic pictograms.
+Oversimplified biological structures.
+Thick cartoon-like outlines.
+Excessive textual annotations.
+Large titles and banners.
+Unnecessary framed boxes.
+Glossy or shiny surfaces.
+White reflective highlights of any kind.
+Artificial three-dimensional lighting.
+Plastic-like molecular structures.
+Glass-like cellular compartments.
+Photorealistic 3D rendering.
+Dramatic shadows.
+Cinematic lighting.
+Decorative textures.
+Excessive transparency.
+Washed-out pastel colours.
+Unnecessary isometric perspective.
+Visually chaotic pathways.
+Incorrect molecular localization.
+Unsupported causal relationships.
+Journal logos, watermarks and publication branding.
+FINAL QUALITY CONTROL
+Before generating the final illustration, verify that:
+All essential scientific concepts are represented.
+Biological morphology and molecular organization are scientifically appropriate.
+Proteins, receptors and transporters are located in their correct biological compartments.
+Established mechanisms are distinguished from hypotheses.
+The composition forms a coherent scientific narrative.
+Illustrations occupy substantially more space than text.
+Biological objects remain large, detailed and clearly recognizable.
+Colours are consistent, rich, opaque and completely matte.
+Outlines are thin, delicate and visually consistent.
+No white reflective shapes, artificial highlights or simulated lighting effects are present.
+Structural depth is communicated through geometry and biological organization rather than illumination.
+Typography is restrained, accurate and unobtrusive.
+The figure resembles professionally hand-crafted editorial scientific vector artwork rather than AI-generated imagery.
+OUTPUT
+Generate a single, original, cohesive, scientifically accurate editorial figure suitable for inclusion in a high-impact biomedical review article, academic textbook or scientific presentation.
+Combine precise biological morphology, extensive molecular detail, completely matte vector rendering, delicate contours, systematic colour encoding and sophisticated scientific composition.
+The final artwork must have a timeless, professionally illustrated appearance consistent with the visual standards of high-quality scientific review journals.
+The illustration must look like manually constructed scientific vector artwork, not a digitally rendered three-dimensional scene.
+Use the highest available resolution, crisp vector-like edges and a landscape 16:9 aspect ratio unless another format is explicitly required.
+Generate only the finished scientific illustration.
